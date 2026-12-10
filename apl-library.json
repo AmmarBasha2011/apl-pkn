@@ -3,7 +3,7 @@
  "package": "pkn",
  "version": "1.0.0",
  "title": "مكتبة pkn للغة APL",
- "description": "مكتبة pkn للغة APL. كلمات عربية للغة APL تلف حزمة pkn.",
+ "description": "أدوات مساعدة صغيرة بأسماء عربية: السجلات والمسارات والنماذج.",
  "entry": "pkn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
