@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pkn للغة APL
 
 مكتبة pkn للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pkn`.
